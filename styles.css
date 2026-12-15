@@ -2000,9 +2000,9 @@ body.has-action-bar .section:not(.hero) {
 }
 
 /* 마지막 섹션(마음 전하실 곳): 페이지 맨 끝까지 내려도 화환 안내가 화면 아래에 떠 있는
-   하단 메뉴에 가리지 않도록 메뉴 높이(+아이폰 홈 바 영역)만큼 더 비움 → 메뉴 위로 48px 이상 보임 */
+   하단 메뉴에 가리지 않도록 메뉴 높이(+아이폰 홈 바 영역)만큼 더 비움 → 화환 안내와 메뉴 사이 약 96px */
 body.has-action-bar .main-content .section.account {
-  padding-bottom: calc(48px + var(--action-bar-h) + var(--safe-bottom));
+  padding-bottom: calc(88px + var(--action-bar-h) + var(--safe-bottom));
 }
 
 body.has-action-bar .toast {
